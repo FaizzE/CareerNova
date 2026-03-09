@@ -96,6 +96,12 @@ export default async function Header() {
               />
             </>
           )}
+
+          {!userId && (
+            <Link href="/sign-in">
+              <Button>Sign In</Button>
+            </Link>
+          )}
         </div>
       </nav>
     </header>
