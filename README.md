@@ -25,7 +25,7 @@ An intelligent platform that helps developers land their dream jobs faster with 
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/careernova.git
+git clone https://github.com/FaizzE/careernova.git
 cd careernova
 ```
 
