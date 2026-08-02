@@ -35,8 +35,19 @@ export default function RootLayout({ children }) {
 
             <footer className="bg-muted/50 py-12">
               <div className="container mx-auto px-4 text-center text-gray-200">
-                <p>
-                  Crafted by a team of dreamers, builders, and coffee lovers ☕
+                <p className="text-sm text-muted-foreground">
+                  Designed & Built by{" "}
+                  <span className="font-semibold text-foreground">
+                    Faizul Islam
+                  </span>
+                  ,{" "}
+                  <span className="font-semibold text-foreground">
+                    Mohsin Wahdi
+                  </span>
+                  , and{" "}
+                  <span className="font-semibold text-foreground">
+                    Md. Zaka Ullah
+                  </span>
                 </p>
               </div>
             </footer>

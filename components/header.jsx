@@ -98,9 +98,14 @@ export default async function Header() {
           )}
 
           {!userId && (
-            <Link href="/sign-in">
-              <Button>Sign In</Button>
-            </Link>
+            <div className="flex items-center gap-2">
+              <Link href="/sign-in">
+                <Button variant="outline">Sign In</Button>
+              </Link>
+              <Link href="/sign-up">
+                <Button>Get Started</Button>
+              </Link>
+            </div>
           )}
         </div>
       </nav>
